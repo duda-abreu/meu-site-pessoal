@@ -54,7 +54,7 @@ const TEXT = {
     experiencias: [
       {
         id: 1,
-        titulo: 'Consultora de TI JR',
+        titulo: 'Consultora de TI',
         periodo: 'Março/2026 – Atual',
         responsabilidades: [
           'Atuação em projetos de implementação de soluções corporativas SAP, elaboração de especificações funcionais/técnicas e integração entre aplicações.',
@@ -108,7 +108,7 @@ const TEXT = {
     experiencias: [
       {
         id: 1,
-        titulo: 'Jr. IT Consultant',
+        titulo: 'IT Consultant',
         periodo: 'March/2026 – Present',
         responsabilidades: [
           'Involved in SAP corporate solution implementation projects, drafting functional/technical specifications and application integration.',
