@@ -71,7 +71,11 @@
 
     <div v-if="mostrarCurriculo" class="modal-curriculo" @click.self="fecharCurriculo">
       <div class="modal-content">
-        <button class="close-btn" @click="fecharCurriculo">&times;</button>
+        <button type="button" class="close-btn" :aria-label="content.close" @click="fecharCurriculo">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+          </svg>
+        </button>
         <object
           data="/CV - Maria Eduarda Abreu.pdf#toolbar=0&navpanes=0"
           type="application/pdf"
@@ -118,7 +122,8 @@ const TEXT = {
     ],
     pdfUnsupported: 'Seu navegador não suporta visualização de PDF.',
     clickToDownload: 'Clique para baixar',
-    downloadResume: 'Baixar Currículo ⬇️'
+    downloadResume: 'Baixar Currículo ⬇️',
+    close: 'Fechar'
   },
   en: {
     heroPrefix: 'Software Developer at',
@@ -135,7 +140,8 @@ const TEXT = {
     ],
     pdfUnsupported: 'Your browser does not support PDF viewing.',
     clickToDownload: 'Click to download',
-    downloadResume: 'Download Résumé ⬇️'
+    downloadResume: 'Download Résumé ⬇️',
+    close: 'Close'
   }
 }
 
@@ -516,8 +522,8 @@ h1 {
   border: none;
   width: 40px;
   height: 40px;
+  padding: 0;
   border-radius: 50%;
-  font-size: 24px;
   cursor: pointer;
   display: flex;
   align-items: center;
@@ -580,6 +586,10 @@ h1 {
   
   .pdf-viewer {
     height: 400px;
+  }
+
+  .close-btn {
+    right: -6px;
   }
 }
 </style>
