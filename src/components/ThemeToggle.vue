@@ -20,11 +20,8 @@ export default {
     }
   },
   mounted() {
-    const salvo = localStorage.getItem(THEME_KEY)
-    // sem escolha salva, segue o tema do aparelho
-    this.isDark = salvo
-      ? salvo === 'dark'
-      : window.matchMedia('(prefers-color-scheme: dark)').matches
+    // escuro é o padrão; só fica claro se a pessoa escolher
+    this.isDark = localStorage.getItem(THEME_KEY) !== 'light'
     this.applyTheme()
   },
   methods: {
