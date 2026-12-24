@@ -466,12 +466,11 @@ h1 {
   left: 0;
   right: 0;
   bottom: 0;
-  background: transparent; 
+  background: transparent;
   display: flex;
   justify-content: center;
   align-items: center;
   z-index: 1000;
-  pointer-events: none; 
 }
 
 .modal-content {
@@ -482,7 +481,6 @@ h1 {
   position: relative;
   box-shadow: 0 2px 20px var(--shadow-color);
   border: 1px solid var(--border-color);
-  pointer-events: auto;
 }
 
 .pdf-viewer {
