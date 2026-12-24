@@ -2,7 +2,7 @@
   <header class="navbar-wrapper">
     <div class="navbar">
       <a href="#home" class="nav-logo" aria-label="Duda Abreu" @click.prevent="scrollToSection('home')">
-        <span class="nav-logo-path">~/</span>duda<span class="nav-logo-cursor">_</span>
+        <span class="nav-logo-tag">&lt;</span>duda<span class="nav-logo-tag">/&gt;</span>
       </a>
 
       <nav class="nav-links">
@@ -125,8 +125,7 @@ export default {
   white-space: nowrap;
 }
 
-.nav-logo-path,
-.nav-logo-cursor {
+.nav-logo-tag {
   font-family: var(--font-mono);
   color: var(--accent-pink);
 }
