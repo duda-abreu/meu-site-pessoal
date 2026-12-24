@@ -241,7 +241,7 @@ export default {
   flex-direction: column;
   min-height: 100vh;
   padding: 2.5rem 5rem;
-  font-family: 'Segoe UI', system-ui, sans-serif;
+  font-family: var(--font-main);
   line-height: 1.6;
 }
 

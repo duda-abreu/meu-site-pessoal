@@ -102,7 +102,7 @@ export default {
 .nav-link {
   color: var(--text-secondary);
   text-decoration: none;
-  font-family: 'IBM Plex Mono', monospace, sans-serif;
+  font-family: var(--font-mono);
   font-size: 0.85rem;
   font-weight: 500;
   letter-spacing: 1px;
