@@ -11,7 +11,7 @@
 export default {
   data() {
     return {
-      fotoSrc: require('@/assets/nova-foto2.png') 
+      fotoSrc: require('@/assets/nova-foto2.webp') 
     };
   }
 };
