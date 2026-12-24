@@ -10,6 +10,8 @@
 </template>
 
 <script>
+import { ler, salvar } from '@/storage'
+
 const THEME_KEY = 'theme'
 
 export default {
@@ -21,13 +23,13 @@ export default {
   },
   mounted() {
     // escuro é o padrão; só fica claro se a pessoa escolher
-    this.isDark = localStorage.getItem(THEME_KEY) !== 'light'
+    this.isDark = ler(THEME_KEY) !== 'light'
     this.applyTheme()
   },
   methods: {
     toggleTheme() {
       this.isDark = !this.isDark
-      localStorage.setItem(THEME_KEY, this.isDark ? 'dark' : 'light')
+      salvar(THEME_KEY, this.isDark ? 'dark' : 'light')
       this.applyTheme()
     },
     applyTheme() {

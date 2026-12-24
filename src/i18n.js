@@ -1,14 +1,15 @@
 import { reactive, watch } from 'vue'
+import { ler, salvar } from '@/storage'
 
 const STORAGE_KEY = 'locale'
 
 export const i18nState = reactive({
-  locale: localStorage.getItem(STORAGE_KEY) === 'en' ? 'en' : 'pt'
+  locale: ler(STORAGE_KEY) === 'en' ? 'en' : 'pt'
 })
 
 export function setLocale(locale) {
   i18nState.locale = locale
-  localStorage.setItem(STORAGE_KEY, locale)
+  salvar(STORAGE_KEY, locale)
 }
 
 export function toggleLocale() {
