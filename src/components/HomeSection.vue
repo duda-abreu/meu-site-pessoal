@@ -115,10 +115,9 @@ const TEXT = {
     resumeWord: 'currículo',
     sobreMimHeading: 'Sobre mim',
     sobreMimParagrafos: [
-      'Trabalho com desenvolvimento de software há mais de 4 anos, principalmente do lado do Backend — mas gosto de me aventurar no Front-end sempre que dá (como nesse site). Já passei por empresas de diferentes setores, como Seidor, IBM, Icatu Seguros e Domino\'s Pizza, e em cada uma delas ficou ainda mais claro pra mim que um bom desenvolvedor precisa transitar por várias frentes.',
-      'Tecnologia entrou na minha vida cedo. Cresci com computador em casa numa época em que isso ainda não era tão comum, e sempre fui viciada em livros. Nos anos 2010, todo mundo tinha um blog, e o meu começou como um espaço pra falar de livros e animes. Só que, sem perceber, passei mais tempo mexendo no HTML do blog do que escrevendo os posts: trocava o cursor do mouse, colocava player de música tocando escondido e ajustava cada detalhezinho do layout.',
-      'Das tardes brincando com HTML passei a virar noites no Stack Overflow, até parar nas aulas do Gustavo Guanabara ensinando pedra-papel-tesoura em Python. Depois disso, cursar Ciência da Computação foi praticamente inevitável e eu escolhi a melhor do Rio: a UERJ.',
-      'Hoje continuo com a mesma curiosidade de quando passava horas personalizando um blog, mas aplicada a problemas bem maiores. Gosto de entender como tudo se conecta: da regra de negócio aos dados, da arquitetura ao código. É isso que mais me motiva no desenvolvimento de software: construir soluções que sejam simples de usar, fáceis de manter e que realmente resolvam o problema de quem está do outro lado da tela. E, claro, se elas ainda tiverem um design bonito, melhor ainda ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧'
+      'Trabalho com desenvolvimento de software há mais de 4 anos, principalmente do lado do Backend — mas gosto de me aventurar no Front-end sempre que dá (como nesse site). Já passei por Seidor, IBM, Icatu Seguros e Domino\'s Pizza.',
+      'Tecnologia entrou na minha vida cedo: comecei mexendo no HTML de um blog sobre livros e animes, passei a virar noites no Stack Overflow e acabei em Ciência da Computação na UERJ, a melhor do Rio.',
+      'Gosto de entender como tudo se conecta, da regra de negócio ao código, e de construir soluções simples de manter que resolvam o problema de verdade. Se ainda tiverem um design bonito, melhor ainda ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧'
     ],
     pdfUnsupported: 'Seu navegador não suporta visualização de PDF.',
     clickToDownload: 'Clique para baixar',
@@ -133,10 +132,9 @@ const TEXT = {
     resumeWord: 'résumé',
     sobreMimHeading: 'About Me',
     sobreMimParagrafos: [
-      'I\'ve been working in software development for over 4 years, mainly on the Backend side — but I enjoy venturing into Front-end whenever I get the chance (like on this site). I\'ve worked at companies across different industries, such as Seidor, IBM, Icatu Seguros, and Domino\'s Pizza, and each one made it even clearer to me that a good developer needs to move across multiple fronts.',
-      'Technology came into my life early. I grew up with a computer at home at a time when that wasn\'t so common yet, and I was always hooked on books. In the 2010s, everyone had a blog, and mine started as a space to talk about books and anime. Except, without realizing it, I spent more time tinkering with the blog\'s HTML than actually writing posts: swapping out the cursor, sneaking in a hidden background music player, and adjusting every little detail of the layout.',
-      'Afternoons playing around with HTML turned into nights on Stack Overflow, until I landed on Gustavo Guanabara\'s classes teaching rock-paper-scissors in Python. After that, studying Computer Science was pretty much inevitable, and I chose the best school in Rio: UERJ.',
-      'Today I still carry the same curiosity I had spending hours customizing a blog, just applied to much bigger problems. I like understanding how everything connects: from business rules to data, from architecture to code. That\'s what motivates me most in software development: building solutions that are simple to use, easy to maintain, and that truly solve the problem for whoever\'s on the other side of the screen. And, of course, if they still look good, even better ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧'
+      'I\'ve been working in software development for over 4 years, mainly on the Backend side — but I enjoy venturing into Front-end whenever I can (like on this site). I\'ve worked at Seidor, IBM, Icatu Seguros, and Domino\'s Pizza.',
+      'Technology came into my life early: I started out tinkering with the HTML of a blog about books and anime, moved on to late nights on Stack Overflow, and ended up studying Computer Science at UERJ, the best in Rio.',
+      'I like understanding how everything connects, from business rules to code, and building easy-to-maintain solutions that actually solve the problem. And if they look good too, even better ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧'
     ],
     pdfUnsupported: 'Your browser does not support PDF viewing.',
     clickToDownload: 'Click to download',
