@@ -15,6 +15,11 @@ export function toggleLocale() {
   setLocale(i18nState.locale === 'pt' ? 'en' : 'pt')
 }
 
+export const CURRICULO = {
+  pt: '/CV - Maria Eduarda Abreu.pdf',
+  en: '/CV - Maria Eduarda Abreu - EN.pdf'
+}
+
 watch(
   () => i18nState.locale,
   locale => {

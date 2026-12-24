@@ -77,19 +77,20 @@
           </svg>
         </button>
         <object
-          data="/CV - Maria Eduarda Abreu.pdf#toolbar=0&navpanes=0"
+          :key="curriculo"
+          :data="`${curriculo}#toolbar=0&navpanes=0`"
           type="application/pdf"
           width="100%"
           height="500px"
           class="pdf-viewer"
         >
           <p>{{ content.pdfUnsupported }}
-            <a href="/CV - Maria Eduarda Abreu.pdf" download class="download-link">
+            <a :href="curriculo" download class="download-link">
               {{ content.clickToDownload }}
             </a>
           </p>
         </object>
-        <a href="/CV - Maria Eduarda Abreu.pdf" download class="download-btn">
+        <a :href="curriculo" download class="download-btn">
           {{ content.downloadResume }}
         </a>
       </div>
@@ -104,7 +105,7 @@ import MinhasExperiencias from '@/views/MinhasExperiencias.vue'
 import MeusProjetos from '@/views/MeusProjetos.vue'
 import Tecnologias from '@/views/AsTecnologias.vue'
 import Certificados from '@/views/MeusCertificados.vue'
-import { i18nState } from '@/i18n'
+import { i18nState, CURRICULO } from '@/i18n'
 
 const TEXT = {
   pt: {
@@ -166,6 +167,9 @@ export default {
   computed: {
     content() {
       return TEXT[this.i18nState.locale]
+    },
+    curriculo() {
+      return CURRICULO[this.i18nState.locale]
     }
   },
   methods: {

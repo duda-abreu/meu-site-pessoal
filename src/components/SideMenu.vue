@@ -20,7 +20,7 @@
 
       <div class="nav-actions">
         <a
-          href="/CV - Maria Eduarda Abreu.pdf"
+          :href="curriculo"
           download
           class="nav-cv"
           :aria-label="i18nState.locale === 'en' ? 'Download résumé' : 'Baixar currículo'"
@@ -37,7 +37,7 @@
 <script>
 import ThemeToggle from '@/components/ThemeToggle.vue'
 import LanguageToggle from '@/components/LanguageToggle.vue'
-import { i18nState } from '@/i18n'
+import { i18nState, CURRICULO } from '@/i18n'
 
 const NAV_LABELS = {
   pt: { home: 'home', 'sobre-mim': 'sobre mim', experiencias: 'experiências', projetos: 'projetos', skills: 'skills' },
@@ -59,6 +59,9 @@ export default {
     }
   },
   computed: {
+    curriculo() {
+      return CURRICULO[this.i18nState.locale]
+    },
     navItems() {
       const labels = NAV_LABELS[this.i18nState.locale]
       return this.sectionIds.map(id => ({ id, label: labels[id] }))
