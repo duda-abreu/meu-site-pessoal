@@ -54,27 +54,23 @@ const TEXT = {
     experiencias: [
       {
         id: 1,
-        titulo: 'Consultora de TI',
-        periodo: 'Março/2026 – Atual',
+        titulo: 'Consultora de TI | Convergent Charging',
+        periodo: 'Abril/2026 – Atual',
         responsabilidades: [
-          'Atuação em projetos de implementação de soluções corporativas SAP, elaboração de especificações funcionais/técnicas e integração entre aplicações.',
-          'Análise, modelagem e validação de dados: identificação de rotinas e mapeamento das tabelas para garantir a consistência e eficiência do fluxo de informação.',
-          'Investigação de redundâncias e proposição de melhorias estruturais nos modelos de dados para otimizar o processamento e a governança.',
-          'Conexão entre regras de negócio, modelagem e qualidade de software para garantir entregas eficientes e aderentes às demandas dos clientes.'
+          'Análise e validação de dados de processamento e faturamento no módulo de compras recorrentes, utilizando SQL e XML para conferir a consistência das informações e a aplicação das regras de negócio.',
+          'Mapeamento do fluxo de dados entre sistemas e investigação de divergências, identificando em que etapa surgem inconsistências para apoiar a definição e a validação de correções.',
+          'Levantamento de requisitos com stakeholders e especificação funcional de fluxos e regras de dados, com apoio à elaboração de cenários de teste e à homologação das entregas.'
         ]
       },
       {
         id: 2,
-        titulo: 'Estagiária de Desenvolvimento Web',
+        titulo: 'Estagiária de Desenvolvimento de Software | LA Finance | CIO',
         periodo: 'Novembro/2023 – Novembro/2025',
         responsabilidades: [
-          'Desenvolvimento de automações em Python e JavaScript para governança de dados, controle de acessos e segurança de aplicações em IBM Cloud e Mainframe.',
-          'Criação de scripts Python integrados ao Jira com biblioteca Pandas para tratamento, cruzamento e consolidação de dados com geração de relatórios gerenciais.',
-          'Identificação e correção de vulnerabilidades via ferramentas SAST/DAST, Contrast Security e auditoria de dependências JavaScript.',
-          'Desenvolvimento de scripts em Node.js/JavaScript para monitoramento proativo de vulnerabilidades em pipelines Git com integração a GraphQL, REST APIs e alertas automatizados.',
-          'Análise de acessos privilegiados e suporte a processos regulatórios por meio de consultas SQL estruturadas no DBeaver (IBM Db2 em z/OS) e extração de dados.',
-          'Consolidação e refatoração de microsserviços, incluindo redesign de rotas, testes de integração via API Echo e manutenção de pipelines CI/CD com GitHub Actions.',
-          'Gestão do Security Office: administração de acessos em Mainframe/Web, revisões periódicas e produção de documentação técnica para auditorias internas e externas.'
+          'Criação de automações em Python e Pandas para tratar, transformar e consolidar grandes volumes de dados. Integração com Jira, APIs REST e aplicações corporativas para apoiar processos internos de governança e controle de acessos, com geração de relatórios em Excel para acompanhamento das rotinas.',
+          'Refatoração de microsserviços REST, incluindo revisão de rotas e testes de integração via API Echo. Manutenção de pipelines CI/CD no GitHub Actions, com scripts para automatizar builds, testes e deploys em ambientes de homologação e produção.',
+          'Automação em JavaScript e GraphQL integrada ao Contrast Security para executar, sem intervenção manual, o fluxo completo de vulnerabilidades: detecção, correção e validação por testes. A solução incorporou análises SAST/DAST e verificações de dependências e imagens de pipeline.',
+          'Atuação no Security Office com concessão, revogação e revisão de acessos em sistemas mainframe e web. Extração e análise de dados de acessos privilegiados com SQL, DBeaver e IBM Db2 em z/OS para apoiar auditorias periódicas e a rastreabilidade das permissões.'
         ]
       },
       {
@@ -82,23 +78,22 @@ const TEXT = {
         titulo: 'Estagiária de Engenharia de Dados em Transformação Digital',
         periodo: 'Março/2023 – Outubro/2023',
         responsabilidades: [
-          'Construção e manutenção de pipelines de ingestão e transformação de dados (ETL) utilizando Azure Data Factory, Databricks e Python.',
-          'Ingestão e integração de múltiplas fontes de dados, incluindo bancos relacionais, APIs REST e arquivos nos formatos CSV e JSON.',
-          'Elaboração e manutenção de dashboards operacionais e executivos em Power BI e Excel para acompanhamento de KPIs e indicadores de projetos.',
-          'Configuração e gerenciamento de ambientes na nuvem Azure, garantindo disponibilidade, confiabilidade das bases e suporte à governança.',
-          'Apoio no alinhamento estratégico com stakeholders, priorização de backlog das linhas de negócio e mapeamento de riscos/fluxos operacionais.'
+          'Projeto e implementação de pipelines ETL em Azure Data Factory, Databricks e Python, integrando bancos relacionais, APIs REST e arquivos CSV/JSON.',
+          'Desenvolvimento e manutenção de notebooks e scripts em Python para automação, monitoramento e validação de pipelines de dados, apoiando processos de integração, tratamento e análise das informações.',
+          'Configuração e gerenciamento de ambientes Microsoft Azure, garantindo disponibilidade, confiabilidade e suporte à execução dos pipelines e armazenamento dos dados.',
+          'Construção de dashboards e análises em Power BI para acompanhamento de indicadores, KPIs, riscos e evolução de projetos.',
+          'Levantamento e priorização de demandas com áreas de negócio, análise de impacto e refinamento de requisitos para evolução de processos de dados e reporting.'
         ]
       },
       {
         id: 4,
-        titulo: 'Estagiária de Tecnologia em Canais Digitais',
-        periodo: 'Abril/2022 – Fevereiro/2023',
+        titulo: 'Estagiária de TI | Canais Digitais',
+        periodo: 'Março/2022 – Fevereiro/2023',
         responsabilidades: [
-          'Análise de integrações com agregadores de pedidos utilizando consultas SQL e investigação profunda de logs em formato XML.',
-          'Elaboração e execução de mais de 220 cenários de testes manuais e automatizados para validação de funcionalidades e homologação de sistemas.',
-          'Testes de integração de APIs RESTful e simulação de raios de atendimento utilizando a ferramenta Postman.',
-          'Suporte em processos de upgrade de sistemas: backups de ambientes virtuais, aplicação de quickfixes, ajuste de parâmetros no SQL Server e validação pós-deploy.',
-          'Elaboração de cadernos de homologação, manuais técnicos de VMs e padronização/tradução de documentação (PT ↔ EN).'
+          'Utilização da ferramenta Postman para verificação de raios de atendimento e testes de integração de sistemas, incluindo interação com APIs RESTful, análise de inserções e investigação de erros via bancos de dados SQL e logs em XML.',
+          'Elaboração e execução de mais de 220 cenários de teste para homologação de integrações com agregadores de pedidos em múltiplas plataformas, com criação de cadernos de homologação e registro dos resultados.',
+          'Participação ativa em processos de upgrade de sistemas: backup de ambientes virtuais, preparação e aplicação de quickfixes, alteração de parâmetros em SQL Server e validação pós-upgrade.',
+          'Elaboração de documentação técnica, incluindo cadernos de homologação, manuais operacionais e tradução/adaptação de documentação técnica para padronização de processos e disseminação de conhecimento.'
         ]
       }
     ]
@@ -108,27 +103,23 @@ const TEXT = {
     experiencias: [
       {
         id: 1,
-        titulo: 'IT Consultant',
-        periodo: 'March/2026 – Present',
+        titulo: 'IT Consultant | Convergent Charging',
+        periodo: 'April/2026 – Present',
         responsabilidades: [
-          'Involved in SAP corporate solution implementation projects, drafting functional/technical specifications and application integration.',
-          'Data analysis, modeling, and validation: identifying routines and mapping tables to ensure consistency and efficiency of information flow.',
-          'Investigating redundancies and proposing structural improvements to data models to optimize processing and governance.',
-          'Connecting business rules, modeling, and software quality to ensure efficient deliveries aligned with client demands.'
+          'Analysis and validation of processing and billing data in the recurring purchases module, using SQL and XML to check data consistency and the application of business rules.',
+          'Mapping data flows between systems and investigating discrepancies, identifying the stage where inconsistencies arise to support the definition and validation of fixes.',
+          'Requirements gathering with stakeholders and functional specification of data flows and rules, supporting test scenario design and delivery acceptance.'
         ]
       },
       {
         id: 2,
-        titulo: 'Web Development Intern',
+        titulo: 'Software Development Intern | LA Finance | CIO',
         periodo: 'November/2023 – November/2025',
         responsabilidades: [
-          'Developed Python and JavaScript automations for data governance, access control, and application security on IBM Cloud and Mainframe.',
-          'Built Python scripts integrated with Jira using the Pandas library for data processing, cross-referencing, and consolidation, generating management reports.',
-          'Identified and fixed vulnerabilities using SAST/DAST tools, Contrast Security, and JavaScript dependency audits.',
-          'Developed Node.js/JavaScript scripts for proactive vulnerability monitoring in Git pipelines, integrating GraphQL, REST APIs, and automated alerts.',
-          'Analyzed privileged access and supported regulatory processes through structured SQL queries in DBeaver (IBM Db2 on z/OS) and data extraction.',
-          'Consolidated and refactored microservices, including route redesign, integration testing via the Echo API, and maintenance of CI/CD pipelines with GitHub Actions.',
-          'Managed the Security Office: administered Mainframe/Web access, conducted periodic reviews, and produced technical documentation for internal and external audits.'
+          'Built automations in Python and Pandas to process, transform, and consolidate large volumes of data. Integrated Jira, REST APIs, and corporate applications to support internal governance and access control processes, generating Excel reports to track routines.',
+          'Refactored REST microservices, including route review and integration testing via the Echo API. Maintained CI/CD pipelines in GitHub Actions, with scripts to automate builds, tests, and deployments to staging and production environments.',
+          'Built a JavaScript and GraphQL automation integrated with Contrast Security to run the full vulnerability workflow without manual intervention: detection, fixing, and validation through tests. The solution included SAST/DAST analysis and checks on dependencies and pipeline images.',
+          'Worked at the Security Office granting, revoking, and reviewing access to mainframe and web systems. Extracted and analyzed privileged access data with SQL, DBeaver, and IBM Db2 on z/OS to support periodic audits and permission traceability.'
         ]
       },
       {
@@ -136,23 +127,22 @@ const TEXT = {
         titulo: 'Data Engineering Intern, Digital Transformation',
         periodo: 'March/2023 – October/2023',
         responsabilidades: [
-          'Built and maintained data ingestion and transformation (ETL) pipelines using Azure Data Factory, Databricks, and Python.',
-          'Ingested and integrated multiple data sources, including relational databases, REST APIs, and CSV/JSON files.',
-          'Built and maintained operational and executive dashboards in Power BI and Excel to track project KPIs and indicators.',
-          'Configured and managed Azure cloud environments, ensuring availability, database reliability, and governance support.',
-          'Supported strategic alignment with stakeholders, backlog prioritization for business lines, and mapping of risks/operational flows.'
+          'Designed and implemented ETL pipelines in Azure Data Factory, Databricks, and Python, integrating relational databases, REST APIs, and CSV/JSON files.',
+          'Developed and maintained Python notebooks and scripts to automate, monitor, and validate data pipelines, supporting data integration, processing, and analysis.',
+          'Configured and managed Microsoft Azure environments, ensuring availability, reliability, and support for pipeline execution and data storage.',
+          'Built dashboards and analyses in Power BI to track indicators, KPIs, risks, and project progress.',
+          'Gathered and prioritized requests with business areas, performed impact analysis, and refined requirements to evolve data and reporting processes.'
         ]
       },
       {
         id: 4,
-        titulo: 'Technology Intern, Digital Channels',
-        periodo: 'April/2022 – February/2023',
+        titulo: 'IT Intern | Digital Channels',
+        periodo: 'March/2022 – February/2023',
         responsabilidades: [
-          'Analyzed order aggregator integrations using SQL queries and in-depth investigation of XML-format logs.',
-          'Designed and executed over 220 manual and automated test scenarios for feature validation and system acceptance testing.',
-          'Performed RESTful API integration testing and delivery radius simulations using Postman.',
-          'Supported system upgrade processes: virtual environment backups, quickfix application, SQL Server parameter tuning, and post-deploy validation.',
-          "Created acceptance test documentation, VM technical manuals, and standardized/translated documentation (PT ↔ EN)."
+          'Used Postman to verify delivery radius coverage and run system integration tests, including interaction with RESTful APIs, analysis of data insertions, and error investigation through SQL databases and XML logs.',
+          'Designed and executed over 220 test scenarios to validate integrations with order aggregators across multiple platforms, creating acceptance test documents and recording results.',
+          'Took an active part in system upgrades: virtual environment backups, preparation and application of quickfixes, SQL Server parameter changes, and post-upgrade validation.',
+          'Wrote technical documentation, including acceptance test documents and operating manuals, and translated/adapted technical documentation to standardize processes and share knowledge.'
         ]
       }
     ]
