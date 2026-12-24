@@ -380,7 +380,7 @@ h1 {
 .bio-text {
   max-width: 800px;
   margin: 2rem auto 0;
-  font-size: 1.2rem;
+  font-size: 1.1rem;
   color: var(--text-secondary);
 }
 
@@ -578,6 +578,7 @@ h1 {
   }
   
   .graduation-text,
+  .degree-text,
   .bio-text {
     font-size: 1rem;
   }
