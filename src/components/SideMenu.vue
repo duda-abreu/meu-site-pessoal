@@ -84,6 +84,7 @@ export default {
   top: 20px;
   left: 50%;
   transform: translateX(-50%);
+  width: max-content;
   z-index: 9999;
 }
 
@@ -102,10 +103,11 @@ export default {
 .nav-link {
   color: var(--text-secondary);
   text-decoration: none;
-  font-family: var(--font-mono);
+  font-family: var(--font-main);
   font-size: 0.85rem;
   font-weight: 500;
   letter-spacing: 1px;
+  white-space: nowrap;
   transition: all 0.2s ease;
   display: flex;
   align-items: center;
@@ -129,7 +131,7 @@ export default {
   color: var(--accent-blue);
 }
 
-@media (max-width: 640px) {
+@media (max-width: 760px) {
   .navbar-wrapper {
     top: 10px;
     width: calc(100% - 20px);

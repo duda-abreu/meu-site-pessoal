@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap');
 
 html {
   scroll-behavior: smooth;
@@ -25,7 +25,7 @@ html {
   --dot-pattern-color: rgba(255, 143, 194, 0.18);
 
   --font-mono: 'JetBrains Mono', monospace;
-  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-sans: 'Hanken Grotesk', system-ui, sans-serif;
 
   --font-main: var(--font-sans);
 }
@@ -102,6 +102,18 @@ h1, h2, h3, p, span, a, button {
 .btn-pill:hover, .nav-item:hover {
   background-color: var(--surface-soft);
   border-color: var(--accent-pink);
+}
+
+/* Títulos */
+h2,
+.typewriter-text,
+.blinking-cursor,
+.grupo-titulo {
+  font-family: var(--font-mono);
+}
+
+h2 {
+  font-weight: 400;
 }
 
 /* Detalhes menores */

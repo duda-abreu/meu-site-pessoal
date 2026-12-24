@@ -343,7 +343,8 @@ h1 {
   font-size: 2.8rem;
   margin-bottom: 1rem;
   color: var(--text-primary);
-  font-weight: 700;
+  font-weight: 400;
+  white-space: nowrap;
   display: inline-block;
   cursor: pointer;
   user-select: none;
