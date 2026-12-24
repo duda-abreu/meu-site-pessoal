@@ -20,7 +20,11 @@ export default {
     }
   },
   mounted() {
-    this.isDark = localStorage.getItem(THEME_KEY) === 'dark'
+    const salvo = localStorage.getItem(THEME_KEY)
+    // sem escolha salva, segue o tema do aparelho
+    this.isDark = salvo
+      ? salvo === 'dark'
+      : window.matchMedia('(prefers-color-scheme: dark)').matches
     this.applyTheme()
   },
   methods: {
@@ -31,6 +35,8 @@ export default {
     },
     applyTheme() {
       document.documentElement.setAttribute('data-theme', this.isDark ? 'dark' : 'light')
+      const meta = document.querySelector('meta[name="theme-color"]')
+      if (meta) meta.setAttribute('content', this.isDark ? '#1b1420' : '#fdf2f8')
     }
   }
 }

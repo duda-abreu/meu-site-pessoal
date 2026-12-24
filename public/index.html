@@ -12,6 +12,12 @@
 
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <title>Duda Abreu | Portfólio</title>
+  <script>
+    // aplica o tema antes de desenhar a página, pra não piscar claro
+    var tema = localStorage.getItem('theme') ||
+      (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    document.documentElement.setAttribute('data-theme', tema);
+  </script>
 </head>
 <body>
   <noscript>
