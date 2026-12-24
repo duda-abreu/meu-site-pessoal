@@ -1,8 +1,8 @@
 <template>
   <div class="projetos">
     <div class="projetos-cabecalho">
-      <p class="projetos-kicker">{{ content.kicker }}</p>
       <h2>{{ content.heading }}</h2>
+      <p class="projetos-subtitulo">{{ content.subtitle }}</p>
     </div>
 
     <div class="projetos-lista">
@@ -78,7 +78,7 @@ const REPOSITORIES = {
 
 const TEXT = {
   pt: {
-    kicker: 'PROJETOS SELECIONADOS',
+    subtitle: 'Projetos pessoais',
     heading: 'Projetos',
     technologies: 'Tecnologias usadas',
     repository: 'Ver repositório',
@@ -145,7 +145,7 @@ const TEXT = {
     ]
   },
   en: {
-    kicker: 'SELECTED PROJECTS',
+    subtitle: 'Personal projects',
     heading: 'Projects',
     technologies: 'Technologies used',
     repository: 'View repository',
@@ -240,16 +240,13 @@ export default {
   text-align: center;
 }
 
-.projetos-kicker {
-  margin-bottom: 8px;
-  color: var(--accent-pink);
-  font-size: 0.76rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
+.projetos-subtitulo {
+  color: var(--text-secondary);
+  font-size: 1rem;
 }
 
 .projetos-cabecalho h2 {
-  margin-bottom: 10px;
+  margin-bottom: 4px;
   font-size: 2rem;
 }
 
