@@ -126,6 +126,19 @@ h2 {
   font-family: var(--font-mono);
 }
 
+/* Cursor pixel: rosa normal, azul no que é clicável */
+html,
+body {
+  cursor: url('./assets/cursor.svg') 1 1, auto;
+}
+
+a,
+button,
+[role="button"],
+.typewriter-title {
+  cursor: url('./assets/cursor-link.svg') 1 1, pointer !important;
+}
+
 /* Mobile */
 @media (max-width: 768px) {
   body {
