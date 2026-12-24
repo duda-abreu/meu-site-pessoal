@@ -12,13 +12,6 @@ async function initializeApp() {
     await router.isReady()
     
     app.mount('#app')
-
-    console.log('Aplicação inicializada com sucesso!')
-    
-    const loadingElement = document.getElementById('app-loading')
-    if (loadingElement) {
-      loadingElement.remove()
-    }
   } catch (error) {
     console.error('Falha na inicialização da aplicação:', error)
     
