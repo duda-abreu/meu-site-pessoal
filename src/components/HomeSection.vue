@@ -115,7 +115,7 @@ const TEXT = {
     resumeWord: 'currículo',
     sobreMimHeading: 'Sobre mim',
     sobreMimParagrafos: [
-      'Trabalho com desenvolvimento de software há mais de 4 anos, principalmente do lado do Backend — mas gosto de me aventurar no Front-end sempre que dá (como nesse site). Já passei por Seidor, IBM, Icatu Seguros e Domino\'s Pizza.',
+      'Trabalho com desenvolvimento de software há mais de 4 anos, principalmente do lado do Backend — mas gosto de me aventurar no Front-end sempre que dá (como nesse site). Já passei por empresas de diferentes setores, como Seidor, IBM, Icatu Seguros e Domino\'s Pizza, e em cada uma delas ficou ainda mais claro pra mim que um bom desenvolvedor precisa transitar por várias frentes.',
       'Tecnologia entrou na minha vida cedo: comecei mexendo no HTML de um blog sobre livros e animes, passei a virar noites no Stack Overflow e acabei em Ciência da Computação na UERJ, a melhor do Rio.',
       'Gosto de entender como tudo se conecta, da regra de negócio ao código, e de construir soluções simples de manter que resolvam o problema de verdade. Se ainda tiverem um design bonito, melhor ainda ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧'
     ],
@@ -132,7 +132,7 @@ const TEXT = {
     resumeWord: 'résumé',
     sobreMimHeading: 'About Me',
     sobreMimParagrafos: [
-      'I\'ve been working in software development for over 4 years, mainly on the Backend side — but I enjoy venturing into Front-end whenever I can (like on this site). I\'ve worked at Seidor, IBM, Icatu Seguros, and Domino\'s Pizza.',
+      'I\'ve been working in software development for over 4 years, mainly on the Backend side — but I enjoy venturing into Front-end whenever I can (like on this site). I\'ve worked at companies across different industries, such as Seidor, IBM, Icatu Seguros, and Domino\'s Pizza, and each one made it even clearer to me that a good developer needs to move across multiple fronts.',
       'Technology came into my life early: I started out tinkering with the HTML of a blog about books and anime, moved on to late nights on Stack Overflow, and ended up studying Computer Science at UERJ, the best in Rio.',
       'I like understanding how everything connects, from business rules to code, and building easy-to-maintain solutions that actually solve the problem. And if they look good too, even better ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧'
     ],
