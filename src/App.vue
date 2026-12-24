@@ -6,6 +6,7 @@
       <router-view />
     </div>
     <SiteFooter />
+    <CursorTrail />
   </div>
 </template>
 
@@ -13,13 +14,15 @@
 import SideMenu from "@/components/SideMenu.vue";
 import SiteFooter from "@/components/SiteFooter.vue";
 import BackgroundDecor from "@/components/BackgroundDecor.vue";
+import CursorTrail from "@/components/CursorTrail.vue";
 
 export default {
   name: "App",
   components: {
     SideMenu,
     SiteFooter,
-    BackgroundDecor
+    BackgroundDecor,
+    CursorTrail
   }
 };
 </script>
