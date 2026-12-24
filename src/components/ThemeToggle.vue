@@ -41,24 +41,21 @@ export default {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 34px;
-  height: 34px;
+  width: 32px;
+  height: 32px;
   flex-shrink: 0;
-  border-radius: 50%;
+  border-radius: 8px;
   border: 1px solid var(--border-color);
-  background-color: var(--surface);
+  background-color: transparent;
   color: var(--text-primary);
   font-size: 1rem;
   line-height: 1;
   cursor: pointer;
-  transition: all 0.2s ease;
-  margin-left: 4px;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
 }
 
 .theme-toggle:hover {
-  transform: scale(1.1);
   border-color: var(--accent-pink);
-  color: var(--accent-pink);
-  background-color: rgba(255, 143, 194, 0.18);
+  background-color: rgba(255, 143, 194, 0.16);
 }
 </style>

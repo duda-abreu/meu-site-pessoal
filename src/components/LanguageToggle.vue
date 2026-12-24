@@ -1,16 +1,22 @@
 <template>
-  <button
-    class="language-toggle"
-    type="button"
-    @click="toggleLocale"
-    :aria-label="i18nState.locale === 'pt' ? 'Switch to English' : 'Mudar para Português'"
-  >
-    {{ i18nState.locale === 'pt' ? 'EN' : 'PT' }}
-  </button>
+  <div class="language-toggle" role="group" aria-label="Idioma / Language">
+    <button
+      v-for="idioma in ['pt', 'en']"
+      :key="idioma"
+      type="button"
+      class="language-option"
+      :class="{ ativo: i18nState.locale === idioma }"
+      :aria-pressed="i18nState.locale === idioma"
+      :aria-label="idioma === 'pt' ? 'Português' : 'English'"
+      @click="setLocale(idioma)"
+    >
+      {{ idioma.toUpperCase() }}
+    </button>
+  </div>
 </template>
 
 <script>
-import { i18nState, toggleLocale } from '@/i18n'
+import { i18nState, setLocale } from '@/i18n'
 
 export default {
   name: 'LanguageToggle',
@@ -20,7 +26,7 @@ export default {
     }
   },
   methods: {
-    toggleLocale
+    setLocale
   }
 }
 </script>
@@ -28,29 +34,29 @@ export default {
 <style scoped>
 .language-toggle {
   display: flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 34px;
-  height: 34px;
-  flex-shrink: 0;
-  padding: 0 8px;
-  border-radius: 50px;
-  border: 1px solid var(--border-color);
-  background-color: var(--surface);
-  color: var(--text-primary);
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.5px;
-  cursor: pointer;
-  transition: all 0.2s ease;
-  margin-left: 4px;
+  gap: 2px;
 }
 
-.language-toggle:hover {
-  transform: scale(1.1);
-  border-color: var(--accent-pink);
+.language-option {
+  height: 32px;
+  min-width: 30px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.language-option:hover {
   color: var(--accent-pink);
-  background-color: rgba(255, 143, 194, 0.18);
+}
+
+.language-option.ativo {
+  color: var(--text-primary);
+  background-color: rgba(255, 143, 194, 0.22);
 }
 </style>

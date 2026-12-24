@@ -1,19 +1,36 @@
 <template>
   <header class="navbar-wrapper">
-    <nav class="floating-nav">
-      <a
-        v-for="item in navItems"
-        :key="item.id"
-        :href="`#${item.id}`"
-        class="nav-link"
-        :class="{ 'nav-link-active': activeSection === item.id }"
-        @click.prevent="scrollToSection(item.id)"
-      >
-        {{ item.label }}
+    <div class="navbar">
+      <a href="#home" class="nav-logo" aria-label="Duda Abreu" @click.prevent="scrollToSection('home')">
+        <span class="nav-logo-path">~/</span>duda<span class="nav-logo-cursor">_</span>
       </a>
-      <ThemeToggle />
-      <LanguageToggle />
-    </nav>
+
+      <nav class="nav-links">
+        <a
+          v-for="item in navItems"
+          :key="item.id"
+          :href="`#${item.id}`"
+          class="nav-link"
+          :class="{ 'nav-link-active': activeSection === item.id }"
+          @click.prevent="scrollToSection(item.id)"
+        >
+          {{ item.label }}
+        </a>
+      </nav>
+
+      <div class="nav-actions">
+        <a
+          href="/CV - Maria Eduarda Abreu.pdf"
+          download
+          class="nav-cv"
+          :aria-label="i18nState.locale === 'en' ? 'Download résumé' : 'Baixar currículo'"
+        >
+          cv ↓
+        </a>
+        <LanguageToggle />
+        <ThemeToggle />
+      </div>
+    </div>
   </header>
 </template>
 
@@ -23,8 +40,8 @@ import LanguageToggle from '@/components/LanguageToggle.vue'
 import { i18nState } from '@/i18n'
 
 const NAV_LABELS = {
-  pt: { home: 'HOME', 'sobre-mim': 'SOBRE MIM', experiencias: 'EXPERIÊNCIAS', projetos: 'PROJETOS', skills: 'SKILLS' },
-  en: { home: 'HOME', 'sobre-mim': 'ABOUT ME', experiencias: 'EXPERIENCE', projetos: 'PROJECTS', skills: 'SKILLS' }
+  pt: { home: 'home', 'sobre-mim': 'sobre mim', experiencias: 'experiências', projetos: 'projetos', skills: 'skills' },
+  en: { home: 'home', 'sobre-mim': 'about me', experiencias: 'experience', projetos: 'projects', skills: 'skills' }
 }
 
 export default {
@@ -81,84 +98,115 @@ export default {
 <style scoped>
 .navbar-wrapper {
   position: fixed;
-  top: 20px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: max-content;
-  z-index: 9999;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 900;
+  background: color-mix(in srgb, var(--bg-color) 80%, transparent);
+  backdrop-filter: blur(10px);
 }
 
-.floating-nav {
+.navbar {
   display: flex;
   align-items: center;
-  gap: 20px;
-  background-color: var(--surface);
-  padding: 10px 24px;
-  border-radius: 50px;
-  border: 1px solid var(--border-color);
-  box-shadow: 0 4px 20px var(--shadow-color);
-  transition: background-color 0.3s ease, border-color 0.3s ease;
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 24px;
+}
+
+.nav-logo {
+  margin-right: auto;
+  font-family: var(--font-mono);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.nav-logo-path,
+.nav-logo-cursor {
+  font-family: var(--font-mono);
+  color: var(--accent-pink);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 22px;
 }
 
 .nav-link {
   color: var(--text-secondary);
   text-decoration: none;
   font-family: var(--font-main);
-  font-size: 0.85rem;
+  font-size: 0.92rem;
   font-weight: 500;
-  letter-spacing: 1px;
   white-space: nowrap;
-  transition: all 0.2s ease;
-  display: flex;
-  align-items: center;
-  padding: 4px 8px;
-  border-radius: 20px;
+  padding: 4px 0;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
 }
 
 .nav-link:hover {
-  color: var(--accent-pink);
-  background: rgba(255, 143, 194, 0.16);
+  color: var(--text-primary);
 }
 
 .nav-link.nav-link-active {
-  color: var(--accent-pink);
-  font-weight: 700;
+  color: var(--text-primary);
+  border-bottom-color: var(--accent-pink);
 }
 
-.nav-link.nav-link-active::before {
-  content: '⟡';
-  margin-right: 6px;
-  color: var(--accent-blue);
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-cv {
+  display: flex;
+  align-items: center;
+  height: 32px;
+  padding: 0 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.nav-cv:hover {
+  border-color: var(--accent-pink);
+  background-color: rgba(255, 143, 194, 0.16);
 }
 
 @media (max-width: 760px) {
-  .navbar-wrapper {
-    top: 10px;
-    width: calc(100% - 20px);
+  .navbar {
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 10px 16px;
   }
 
-  .floating-nav {
-    gap: 4px;
-    padding: 8px 14px;
-    max-width: 100%;
+  .nav-links {
+    order: 3;
+    width: 100%;
+    gap: 16px;
     overflow-x: auto;
     scrollbar-width: none;
-    justify-content: flex-start;
   }
 
-  .floating-nav::-webkit-scrollbar {
+  .nav-links::-webkit-scrollbar {
     display: none;
   }
 
   .nav-link {
-    font-size: 0.68rem;
-    padding: 4px 6px;
+    font-size: 0.82rem;
     flex-shrink: 0;
-    white-space: nowrap;
-  }
-
-  .nav-link.nav-link-active::before {
-    margin-right: 3px;
   }
 }
 </style>
