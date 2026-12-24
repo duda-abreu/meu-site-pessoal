@@ -6,6 +6,11 @@ const routes = [
     path: '/',
     name: 'Home',
     component: TelaInicial
+  },
+  // links antigos (/experiencias, /skills) voltam pra home
+  {
+    path: '/:caminho(.*)*',
+    redirect: '/'
   }
 ]
 
