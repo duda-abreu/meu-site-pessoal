@@ -9,7 +9,7 @@
     <a href="https://wa.me/5521970923247?text=Olá, gostaria de saber mais sobre seu trabalho" target="_blank" rel="noopener noreferrer" class="icon">
       <img src="@/assets/whatsapp-icon.png" alt="WhatsApp" />
     </a>
-    <a href="mailto:mariaedrdabreu@gmail.com?subject=Olá&body=Gostaria%20de%20saber%20mais%20sobre%20seu%20trabalho" target="_blank" rel="noopener noreferrer" class="icon">
+    <a href="mailto:mariaedrdabreu@gmail.com?subject=Olá&body=Gostaria%20de%20saber%20mais%20sobre%20seu%20trabalho" class="icon">
       <img src="@/assets/gmail-icon.png" alt="E-mail" />
     </a>
   </div>

@@ -140,6 +140,25 @@ button,
   cursor: url('./assets/cursor-link.svg') 1 1, pointer !important;
 }
 
+/* Quem pede menos movimento no sistema não vê animações */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .fade-in {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
 /* Mobile */
 @media (max-width: 768px) {
   body {

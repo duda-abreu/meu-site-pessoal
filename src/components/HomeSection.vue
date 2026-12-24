@@ -2,9 +2,9 @@
   <div class="home-container">
     <div id="home" class="intro-section">
       <div class="text-content">
-        <h2 class="typewriter-title" @mouseenter="embaralharTexto">
+        <h1 class="typewriter-title" aria-label="Duda Abreu" @mouseenter="embaralharTexto">
           <span class="typewriter-text">{{ textoDigitado }}</span><span class="blinking-cursor">_</span>
-        </h2>
+        </h1>
         
         <p class="graduation-text">
           {{ content.heroPrefix }}
@@ -179,6 +179,9 @@ export default {
     fecharCurriculo() {
       this.mostrarCurriculo = false
     },
+    aoTeclar(evento) {
+      if (evento.key === 'Escape') this.fecharCurriculo()
+    },
     digitarTexto() {
       if (this.indexDigitacao < this.textoCompleto.length) {
         this.textoDigitado += this.textoCompleto.charAt(this.indexDigitacao);
@@ -219,6 +222,7 @@ export default {
   },
 
   mounted() {
+    window.addEventListener('keydown', this.aoTeclar);
     this.digitarTexto();
     this.observer = new IntersectionObserver(this.handleIntersect, {
       root: null,
@@ -232,6 +236,7 @@ export default {
     });
   },
   beforeUnmount() {
+    window.removeEventListener('keydown', this.aoTeclar);
     if (this.observer) this.observer.disconnect();
   }
 }

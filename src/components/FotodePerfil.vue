@@ -1,7 +1,7 @@
 <template>
   <div class="foto-de-perfil">
     <a href="https://www.linkedin.com/in/mariaeduardaabreu/" target="_blank" rel="noopener noreferrer" class="foto-container">
-      <img :src="fotoSrc" alt="Minha Foto" />
+      <img :src="fotoSrc" alt="Duda Abreu" />
       <div class="borda-destaque"></div>
     </a>
   </div>
