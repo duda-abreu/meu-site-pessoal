@@ -6,7 +6,9 @@
     "serve": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "cv": "node scripts/gera-cv.mjs",
+    "cv:confere": "node scripts/gera-cv.mjs --confere"
   },
   "dependencies": {
     "vue": "^3.4.33",
