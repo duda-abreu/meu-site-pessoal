@@ -1,6 +1,5 @@
 <template>
   <div id="app">
-    <BackgroundDecor />
     <SideMenu />
     <div class="page-content">
       <router-view />
@@ -12,14 +11,12 @@
 <script>
 import SideMenu from "@/components/SideMenu.vue";
 import SiteFooter from "@/components/SiteFooter.vue";
-import BackgroundDecor from "@/components/BackgroundDecor.vue";
 
 export default {
   name: "App",
   components: {
     SideMenu,
-    SiteFooter,
-    BackgroundDecor
+    SiteFooter
   }
 };
 </script>
