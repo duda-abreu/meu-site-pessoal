@@ -1,6 +1,6 @@
 <template>
   <footer class="site-footer">
-    <p>&copy; 2026 - {{ i18nState.locale === 'pt' ? 'Criado por' : 'Created by' }} Maria Eduarda Abreu</p>
+    <p>&copy; {{ ano }} - {{ i18nState.locale === 'pt' ? 'Criado por' : 'Created by' }} Maria Eduarda Abreu</p>
   </footer>
 </template>
 
@@ -10,7 +10,7 @@ import { i18nState } from '@/i18n'
 export default {
   name: 'SiteFooter',
   data() {
-    return { i18nState }
+    return { i18nState, ano: new Date().getFullYear() }
   }
 }
 </script>
