@@ -83,6 +83,7 @@ import { i18nState } from '@/i18n'
 import { imagem } from '@/imagens'
 
 const REPOSITORIES = {
+  pdfOtp: 'https://github.com/duda-abreu/pdf-otp',
   divtrack: 'https://github.com/duda-abreu/divtrack',
   frenchlingo: 'https://github.com/duda-abreu/frenchlingo',
   djsBestFriend: 'https://github.com/duda-abreu/djs-best-friend',
@@ -103,6 +104,20 @@ const TEXT = {
     demo: 'Ver demo',
     openProject: 'Abrir repositório do projeto',
     projects: [
+      {
+        slug: 'pdf-otp',
+        nome: 'PDF OTP',
+        imagem: 'pdf-otp.webp',
+        alt: 'Tela de edição de texto do PDF OTP',
+        repositorio: REPOSITORIES.pdfOtp,
+        descricao: 'Extensão para Opera GX, Chrome e Edge que lê, edita e converte PDFs direto no navegador, sem conta e sem enviar arquivos.',
+        destaques: [
+          'Edição do texto dentro do próprio PDF, mantendo fonte, cor e alinhamento',
+          'OCR em português e inglês para tornar PDFs escaneados editáveis',
+          'Modo livro em 3D e mais de 40 ferramentas para organizar, converter e proteger'
+        ],
+        tecnologias: ['JavaScript', 'HTML', 'CSS', 'WebGL', 'PDF.js', 'pdf-lib', 'Tesseract']
+      },
       {
         slug: 'divtrack',
         nome: 'DivTrack',
@@ -173,6 +188,20 @@ const TEXT = {
     demo: 'Live demo',
     openProject: 'Open project repository',
     projects: [
+      {
+        slug: 'pdf-otp',
+        nome: 'PDF OTP',
+        imagem: 'pdf-otp.webp',
+        alt: 'PDF OTP text editing screen',
+        repositorio: REPOSITORIES.pdfOtp,
+        descricao: 'An extension for Opera GX, Chrome and Edge that reads, edits and converts PDFs right in the browser, with no account and no file uploads.',
+        destaques: [
+          'Edits the text inside the PDF itself, keeping font, color and alignment',
+          'OCR in Portuguese and English to make scanned PDFs editable',
+          '3D book mode and 40+ tools to organize, convert and protect files'
+        ],
+        tecnologias: ['JavaScript', 'HTML', 'CSS', 'WebGL', 'PDF.js', 'pdf-lib', 'Tesseract']
+      },
       {
         slug: 'divtrack',
         nome: 'DivTrack',
