@@ -142,9 +142,9 @@ const TEXT = {
         demo: DEMOS.frenchlingo,
         descricao: 'Aplicação para aprender francês com música, combinando letra sincronizada, tradução e exercícios de compreensão.',
         destaques: [
-          'Letras sincronizadas com tradução e vocabulário',
-          'Ditados e exercícios usando trechos reais de músicas',
-          'Parcours Défi: trilha de aprendizagem com desafios graduais de gramática, conversação e acompanhamento de progresso'
+          'Mais de 50 músicas com letra sincronizada, tradução e vocabulário',
+          'Ditados com trechos reais das músicas e revisão dos pontos fracos',
+          'Parcours Défi: curso com 22 unidades e 288 atividades, do A2 ao caminho para o B1, incluindo francês para viagem'
         ],
         tecnologias: ['Python', 'HTML', 'CSS', 'JavaScript']
       },
@@ -157,11 +157,11 @@ const TEXT = {
         demo: DEMOS.djsBestFriend,
         descricao: 'Ferramenta para pesquisar faixas, ouvir prévias, consultar BPM e organizar referências para sets de DJ.',
         destaques: [
-          'Busca e prévias oficiais na versão web',
+          'Busca, prévias oficiais e faixas em alta da semana na versão web',
           'Integração local com Spotify e YouTube',
-          'BPM, tendências do Beatport e fila de downloads pessoais'
+          'BPM estimado, tendências de house e techno pelo Deezer e fila de downloads pessoais'
         ],
-        tecnologias: ['Python', 'FastAPI', 'JavaScript', 'Spotify API', 'YouTube API', 'Docker']
+        tecnologias: ['Python', 'FastAPI', 'JavaScript', 'Spotify API', 'Deezer API', 'YouTube API', 'Docker']
       },
       {
         slug: 'mlops-devsecops-tcc',
@@ -226,9 +226,9 @@ const TEXT = {
         demo: DEMOS.frenchlingo,
         descricao: 'An app for learning French through music, combining synchronized lyrics, translations and listening exercises.',
         destaques: [
-          'Synchronized lyrics with translations and vocabulary',
-          'Dictation and exercises using real song excerpts',
-          'Parcours Défi: a learning path with progressive grammar and conversation challenges, plus progress tracking'
+          '50+ songs with synchronized lyrics, translations and vocabulary',
+          'Dictation with real song excerpts and review of weak points',
+          'Parcours Défi: a course with 22 units and 288 activities, from A2 towards B1, including French for travel'
         ],
         tecnologias: ['Python', 'HTML', 'CSS', 'JavaScript']
       },
@@ -241,11 +241,11 @@ const TEXT = {
         demo: DEMOS.djsBestFriend,
         descricao: 'A tool to search tracks, play previews, check BPM and organize references for DJ sets.',
         destaques: [
-          'Search and official previews in the web version',
+          'Search, official previews and weekly trending tracks in the web version',
           'Local Spotify and YouTube integrations',
-          'BPM, Beatport trends and personal download queue'
+          'Estimated BPM, house and techno trends from Deezer and personal download queue'
         ],
-        tecnologias: ['Python', 'FastAPI', 'JavaScript', 'Spotify API', 'YouTube API', 'Docker']
+        tecnologias: ['Python', 'FastAPI', 'JavaScript', 'Spotify API', 'Deezer API', 'YouTube API', 'Docker']
       },
       {
         slug: 'mlops-devsecops-tcc',
