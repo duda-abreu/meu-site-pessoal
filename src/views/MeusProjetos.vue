@@ -108,7 +108,7 @@ const TEXT = {
         slug: 'pdf-otp',
         nome: 'PDF OTP',
         imagem: 'pdf-otp.webp',
-        alt: 'Tela de edição de texto do PDF OTP',
+        alt: 'Modo livro do PDF OTP com Le Petit Prince aberto',
         repositorio: REPOSITORIES.pdfOtp,
         descricao: 'Extensão para Opera GX, Chrome e Edge que lê, edita e converte PDFs direto no navegador, sem conta e sem enviar arquivos.',
         destaques: [
@@ -192,7 +192,7 @@ const TEXT = {
         slug: 'pdf-otp',
         nome: 'PDF OTP',
         imagem: 'pdf-otp.webp',
-        alt: 'PDF OTP text editing screen',
+        alt: 'PDF OTP book mode with Le Petit Prince open',
         repositorio: REPOSITORIES.pdfOtp,
         descricao: 'An extension for Opera GX, Chrome and Edge that reads, edits and converts PDFs right in the browser, with no account and no file uploads.',
         destaques: [
