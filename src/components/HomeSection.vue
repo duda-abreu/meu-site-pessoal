@@ -36,7 +36,7 @@
           <p>
             {{ content.bioIntro }}
             <a href="#skills" class="text-link">Skills</a> {{ content.bioAnd }}
-            <a href="#" class="text-link" @click.prevent="abrirCurriculo">
+            <a :href="curriculo" target="_blank" rel="noopener" class="text-link" @click="abrirCurriculo">
               {{ content.resumeWord }}<span class="download-icon"></span>
             </a>
           </p>
@@ -173,7 +173,12 @@ export default {
     }
   },
   methods: {
-    abrirCurriculo() {
+    abrirCurriculo(evento) {
+      // celular não mostra pdf direito dentro da página, então deixa o link abrir em outra aba
+      const semVisor = navigator.pdfViewerEnabled === false
+      if (semVisor || window.matchMedia('(pointer: coarse)').matches) return
+
+      evento.preventDefault()
       this.mostrarCurriculo = true
     },
     fecharCurriculo() {
