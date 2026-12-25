@@ -51,14 +51,26 @@
               </li>
             </ul>
 
-            <a
-              :href="projeto.repositorio"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="repositorio-link"
-            >
-              {{ content.repository }} <span aria-hidden="true">↗</span>
-            </a>
+            <div class="projeto-links">
+              <a
+                v-if="projeto.demo"
+                :href="projeto.demo"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="repositorio-link"
+                :aria-label="`${content.demo}: ${projeto.nome}`"
+              >
+                {{ content.demo }} <span aria-hidden="true">↗</span>
+              </a>
+              <a
+                :href="projeto.repositorio"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="repositorio-link"
+              >
+                {{ content.repository }} <span aria-hidden="true">↗</span>
+              </a>
+            </div>
           </div>
         </div>
       </article>
@@ -77,12 +89,18 @@ const REPOSITORIES = {
   tcc: 'https://github.com/duda-abreu/mlops-devsecops-tcc'
 }
 
+const DEMOS = {
+  frenchlingo: 'https://duda-abreu.github.io/frenchlingo/',
+  djsBestFriend: 'https://duda-abreu.github.io/djs-best-friend/'
+}
+
 const TEXT = {
   pt: {
     subtitle: 'Projetos pessoais',
     heading: 'Projetos',
     technologies: 'Tecnologias usadas',
     repository: 'Ver repositório',
+    demo: 'Ver demo',
     openProject: 'Abrir repositório do projeto',
     projects: [
       {
@@ -106,6 +124,7 @@ const TEXT = {
         imagem: 'frenchlingo.webp',
         alt: 'Tela do curso interativo do FrenchLingo',
         repositorio: REPOSITORIES.frenchlingo,
+        demo: DEMOS.frenchlingo,
         descricao: 'Aplicação para aprender francês com música, combinando letra sincronizada, tradução e exercícios de compreensão.',
         destaques: [
           'Letras sincronizadas com tradução e vocabulário',
@@ -120,6 +139,7 @@ const TEXT = {
         imagem: 'djs-best-friend.webp',
         alt: "Tela principal do DJ's Best Friend",
         repositorio: REPOSITORIES.djsBestFriend,
+        demo: DEMOS.djsBestFriend,
         descricao: 'Ferramenta para pesquisar faixas, ouvir prévias, consultar BPM e organizar referências para sets de DJ.',
         destaques: [
           'Busca e prévias oficiais na versão web',
@@ -150,6 +170,7 @@ const TEXT = {
     heading: 'Projects',
     technologies: 'Technologies used',
     repository: 'View repository',
+    demo: 'Live demo',
     openProject: 'Open project repository',
     projects: [
       {
@@ -173,6 +194,7 @@ const TEXT = {
         imagem: 'frenchlingo.webp',
         alt: 'FrenchLingo interactive course screen',
         repositorio: REPOSITORIES.frenchlingo,
+        demo: DEMOS.frenchlingo,
         descricao: 'An app for learning French through music, combining synchronized lyrics, translations and listening exercises.',
         destaques: [
           'Synchronized lyrics with translations and vocabulary',
@@ -187,6 +209,7 @@ const TEXT = {
         imagem: 'djs-best-friend.webp',
         alt: "DJ's Best Friend main screen",
         repositorio: REPOSITORIES.djsBestFriend,
+        demo: DEMOS.djsBestFriend,
         descricao: 'A tool to search tracks, play previews, check BPM and organize references for DJ sets.',
         destaques: [
           'Search and official previews in the web version',
@@ -397,8 +420,13 @@ export default {
   font-size: 0.7rem;
 }
 
+.projeto-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+}
+
 .repositorio-link {
-  align-self: flex-start;
   padding-bottom: 3px;
   border-bottom: 1px solid var(--accent-pink);
   color: var(--accent-pink);
