@@ -136,19 +136,21 @@ export default {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 22px;
+  gap: 4px;
 }
 
 .nav-link {
   color: var(--text-secondary);
   text-decoration: none;
   font-family: var(--font-main);
-  font-size: 0.92rem;
-  font-weight: 500;
+  font-size: 0.88rem;
+  font-weight: 600;
   white-space: nowrap;
-  padding: 4px 0;
-  border-bottom: 2px solid transparent;
-  transition: color 0.2s ease, border-color 0.2s ease;
+  padding: 7px 13px;
+  border: 1px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+  letter-spacing: -0.01em;
+  border-radius: 10px;
 }
 
 .nav-link:hover {
@@ -157,7 +159,8 @@ export default {
 
 .nav-link.nav-link-active {
   color: var(--text-primary);
-  border-bottom-color: var(--accent-pink);
+  border-color: var(--border-color);
+  background-color: var(--surface);
 }
 
 .nav-actions {
@@ -184,7 +187,7 @@ export default {
 
 .nav-cv:hover {
   border-color: var(--accent-pink);
-  background-color: rgba(255, 143, 194, 0.16);
+  background-color: var(--surface-hover);
 }
 
 @media (max-width: 760px) {
@@ -197,7 +200,6 @@ export default {
   .nav-links {
     order: 3;
     width: 100%;
-    gap: 16px;
     overflow-x: auto;
     scrollbar-width: none;
   }
@@ -207,7 +209,6 @@ export default {
   }
 
   .nav-link {
-    font-size: 0.82rem;
     flex-shrink: 0;
   }
 }

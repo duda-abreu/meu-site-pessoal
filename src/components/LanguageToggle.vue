@@ -56,7 +56,7 @@ export default {
 }
 
 .language-option.ativo {
-  color: var(--text-primary);
-  background-color: rgba(255, 143, 194, 0.22);
+  color: var(--chip-text);
+  background-color: var(--chip-bg);
 }
 </style>

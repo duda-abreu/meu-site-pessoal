@@ -42,7 +42,7 @@ test('todas as imagens carregam', async ({ page }) => {
 
 test('abre no escuro e lembra o tema escolhido', async ({ page }) => {
   const html = page.locator('html')
-  const fundo = () => page.evaluate(() => getComputedStyle(document.body, '::before').backgroundImage)
+  const fundo = () => page.evaluate(() => getComputedStyle(document.documentElement).backgroundColor)
 
   await expect(html).toHaveAttribute('data-theme', 'dark')
   const escuro = await fundo()

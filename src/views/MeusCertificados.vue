@@ -178,14 +178,14 @@ export default {
 .certificado-item {
   margin: 15px 0;
   padding: 15px;
-  background: var(--surface-soft);
-  border-radius: 8px;
+  background: var(--surface);
+  border-radius: 16px;
   border: 1px solid var(--border-color);
   transition: all 0.3s ease;
 }
 
 .certificado-item:hover {
-  background: rgba(255, 143, 194, 0.14);
+  background: var(--surface-hover);
   border-color: var(--accent-pink);
   box-shadow: 0 4px 14px var(--shadow-color);
 }
@@ -238,7 +238,7 @@ export default {
 
 .modal-titlebar-texto {
   flex: 1;
-  color: #ffffff;
+  color: var(--on-accent);
   font-size: 0.85rem;
   font-weight: 700;
   white-space: nowrap;
@@ -258,7 +258,7 @@ export default {
 
 .fechar-modal {
   background: transparent;
-  color: #ffffff;
+  color: var(--on-accent);
   border: none;
   width: 26px;
   height: 26px;

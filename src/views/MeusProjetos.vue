@@ -286,7 +286,7 @@ export default {
   overflow: hidden;
   border: 1px solid var(--border-color);
   border-radius: 18px;
-  background: var(--surface-soft);
+  background: var(--surface);
   box-shadow: 0 12px 34px var(--shadow-color);
   transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
 }
@@ -344,12 +344,12 @@ export default {
 .projeto-status,
 .projeto-nota {
   padding: 5px 10px;
-  border: 1px solid var(--border-color);
+  border: 1px solid transparent;
   border-radius: 999px;
-  color: var(--accent-pink);
-  background: rgba(255, 143, 194, 0.12);
-  font-size: 0.72rem;
-  font-weight: 700;
+  color: var(--chip-text);
+  background: var(--chip-bg);
+  font-size: 0.75rem;
+  font-weight: 600;
 }
 
 .projeto-status::before {
@@ -367,6 +367,8 @@ export default {
   margin-bottom: 12px;
   font-size: clamp(1.55rem, 3vw, 2.15rem);
   line-height: 1.15;
+  font-weight: 800;
+  letter-spacing: -0.035em;
 }
 
 .projeto-descricao {
@@ -413,11 +415,12 @@ export default {
 
 .projeto-tecnologias li {
   padding: 5px 9px;
-  border: 1px solid var(--border-color-blue);
+  border: 1px solid transparent;
   border-radius: 999px;
-  color: var(--text-secondary);
-  background: var(--surface-soft);
-  font-size: 0.7rem;
+  color: var(--chip-text);
+  background: var(--chip-bg);
+  font-size: 0.75rem;
+  font-weight: 600;
 }
 
 .projeto-links {
@@ -437,8 +440,8 @@ export default {
 
 .repositorio-link:hover,
 .repositorio-link:focus-visible {
-  color: var(--accent-blue);
-  border-color: var(--accent-blue);
+  color: var(--accent-hover);
+  border-color: var(--accent-hover);
 }
 
 @media (max-width: 900px) {

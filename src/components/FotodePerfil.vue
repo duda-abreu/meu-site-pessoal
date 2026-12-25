@@ -46,7 +46,7 @@ export default {
 
 .foto-container:hover img {
   transform: scale(1.05);
-  box-shadow: 0 0 24px rgba(255, 143, 194, 0.45);
+  box-shadow: 0 0 24px rgba(239, 163, 198, 0.45);
 }
 
 .borda-destaque {
@@ -55,16 +55,12 @@ export default {
   left: 0;
   width: 100%;
   height: 100%;
-  border: 3px solid var(--border-color-blue);
+  border: 3px solid var(--accent-pink);
   border-radius: 50%;
   z-index: 0;
   box-sizing: border-box;
   animation: girar 3s linear infinite;
   transition: border-color 0.3s ease;
-}
-
-.foto-container:hover .borda-destaque {
-  border-color: var(--accent-pink);
 }
 
 @keyframes girar {

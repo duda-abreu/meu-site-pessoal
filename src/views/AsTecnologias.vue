@@ -133,9 +133,9 @@ export default {
 }
 
 .grupo-card {
-  background: var(--surface-soft);
+  background: var(--surface);
   border: 1px solid var(--border-color);
-  border-radius: 8px;
+  border-radius: 16px;
   padding: 16px 18px 18px;
   box-shadow: 0 2px 6px var(--shadow-color);
   transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
@@ -143,23 +143,17 @@ export default {
 
 .grupo-card:hover {
   border-color: var(--accent-pink);
-  background-color: rgba(255, 143, 194, 0.08);
+  background-color: var(--surface-hover);
   box-shadow: 0 4px 14px var(--shadow-color);
 }
 
 .grupo-titulo {
-  font-size: 0.85rem;
-  font-weight: 700;
-  letter-spacing: 1px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--accent-pink);
+  color: var(--text-label);
   margin-bottom: 14px;
-}
-
-.grupo-titulo::before {
-  content: '⟡';
-  margin-right: 6px;
-  color: var(--accent-blue);
 }
 
 .icones-tecnologias {
@@ -204,7 +198,7 @@ export default {
 .tecnologia-item:hover .icone-tecnologia {
   transform: scale(1.1);
   border-color: var(--accent-pink);
-  background: rgba(255, 143, 194, 0.22);
+  background: #f9dfea;
   box-shadow: 0 4px 16px var(--shadow-color);
 }
 
@@ -213,6 +207,7 @@ export default {
   color: var(--text-secondary);
   text-align: center;
   white-space: nowrap;
+  font-weight: 500;
 }
 
 @media (max-width: 768px) {

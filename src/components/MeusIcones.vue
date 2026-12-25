@@ -38,7 +38,7 @@ export default {
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.92);
+  background: var(--surface);
   border: 1px solid var(--border-color);
   box-shadow: 0 2px 8px var(--shadow-color);
   transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
@@ -51,6 +51,11 @@ export default {
   transition: transform 0.3s ease;
 }
 
+/* os ícones são pretos, no escuro ficam brancos */
+:root[data-theme="dark"] .icon img {
+  filter: invert(1);
+}
+
 .icon:hover img {
   transform: scale(1.15);
 }
@@ -58,7 +63,7 @@ export default {
 .icon:hover {
   transform: translateY(-2px);
   border-color: var(--accent-pink);
-  background: rgba(255, 143, 194, 0.22);
+  background: var(--chip-bg);
   box-shadow: 0 4px 16px var(--shadow-color);
 }
 

@@ -35,7 +35,7 @@ export default {
     applyTheme() {
       document.documentElement.setAttribute('data-theme', this.isDark ? 'dark' : 'light')
       const meta = document.querySelector('meta[name="theme-color"]')
-      if (meta) meta.setAttribute('content', this.isDark ? '#1b1420' : '#fdf2f8')
+      if (meta) meta.setAttribute('content', this.isDark ? '#110f11' : '#f7f4f5')
     }
   }
 }
@@ -61,6 +61,6 @@ export default {
 
 .theme-toggle:hover {
   border-color: var(--accent-pink);
-  background-color: rgba(255, 143, 194, 0.16);
+  background-color: var(--surface-hover);
 }
 </style>

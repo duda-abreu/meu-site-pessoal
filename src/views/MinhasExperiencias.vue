@@ -100,10 +100,10 @@ export default {
 }
 
 .experiencia-item {
-  background-color: var(--surface-soft);
+  background-color: var(--surface);
   padding: 12px 18px;
   margin-bottom: 12px;
-  border-radius: 8px;
+  border-radius: 16px;
   border: 1px solid var(--border-color);
   box-shadow: 0 2px 6px var(--shadow-color);
   transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
@@ -112,7 +112,7 @@ export default {
 .experiencia-item:hover {
   transform: translateY(-2px);
   border-color: var(--accent-pink);
-  background-color: rgba(255, 143, 194, 0.1);
+  background-color: var(--surface-hover);
   box-shadow: 0 4px 14px var(--shadow-color);
 }
 
@@ -142,7 +142,7 @@ export default {
 }
 
 .experiencia-item:hover .empresa-imagem {
-  background: rgba(255, 143, 194, 0.22);
+  background: #f9dfea;
   border-color: var(--accent-pink);
 }
 
@@ -152,11 +152,12 @@ export default {
 
 .cargo-titulo {
   font-size: 1.1em;
-  font-weight: 600;
+  font-weight: 700;
   color: var(--text-primary);
   cursor: pointer;
   margin: 0;
   transition: color 0.2s ease;
+  letter-spacing: -0.015em;
 }
 
 .cargo-titulo:focus-visible {
@@ -174,10 +175,10 @@ export default {
 }
 
 .empresa-detalhes {
-  background-color: var(--surface-soft);
+  background-color: var(--surface-hover);
   color: var(--text-primary);
   padding: 8px 12px;
-  border-radius: 6px;
+  border-radius: 10px;
   margin-bottom: 10px;
   text-align: left;
   display: flex;

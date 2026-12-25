@@ -352,14 +352,16 @@ h1 {
 }
 
 .typewriter-title {
-  font-size: 2.8rem;
+  font-size: 4.2rem;
   margin-bottom: 1rem;
   color: var(--text-primary);
-  font-weight: 400;
+  font-weight: 800;
   white-space: nowrap;
   display: inline-block;
   cursor: pointer;
   user-select: none;
+  line-height: 1.1;
+  letter-spacing: -0.055em;
 }
 
 .blinking-cursor {
@@ -368,6 +370,7 @@ h1 {
   font-weight: bold;
   animation: piscar 0.8s infinite;
   margin-left: 2px;
+  letter-spacing: 0;
 }
 
 @keyframes piscar {
@@ -398,7 +401,7 @@ h1 {
 .graduation-text a,
 .bio-text a {
   color: var(--accent-pink);
-  font-weight: bold;
+  font-weight: 600;
   text-decoration: none;
   cursor: pointer;
   display: inline-block;
@@ -409,7 +412,7 @@ h1 {
 .text-link:hover,
 .graduation-text a:hover,
 .bio-text a:hover {
-  color: var(--accent-blue);
+  color: var(--accent-hover);
   transform: scale(1.02);
 }
 
@@ -436,7 +439,7 @@ h1 {
 }
 
 .download-btn:hover {
-  background: var(--accent-blue);
+  background: var(--accent-hover);
   transform: scale(1.05);
 }
 
@@ -510,7 +513,7 @@ h1 {
 .download-btn {
   display: block;
   background: var(--accent-pink);
-  color: #ffffff;
+  color: var(--on-accent);
   text-align: center;
   padding: 12px;
   border-radius: 6px;
@@ -531,7 +534,7 @@ h1 {
   top: -15px;
   right: -15px;
   background: var(--accent-pink);
-  color: #ffffff;
+  color: var(--on-accent);
   border: none;
   width: 40px;
   height: 40px;
@@ -546,7 +549,7 @@ h1 {
 }
 
 .close-btn:hover {
-  background: var(--accent-blue);
+  background: var(--accent-hover);
   transform: scale(1.1);
 }
 
@@ -568,6 +571,10 @@ h1 {
     text-align: center;
   }
   
+  .typewriter-title {
+    font-size: 3.1rem;
+  }
+
   .profile-photo img {
     width: 18rem;
     height: 18rem;
