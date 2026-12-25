@@ -2,3 +2,5 @@ node_modules
 .claude
 dist
 .DS_Store
+test-results
+playwright-report

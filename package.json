@@ -8,7 +8,8 @@
     "preview": "vite preview",
     "lint": "eslint .",
     "cv": "node scripts/gera-cv.mjs",
-    "cv:confere": "node scripts/gera-cv.mjs --confere"
+    "cv:confere": "node scripts/gera-cv.mjs --confere",
+    "test": "playwright test"
   },
   "dependencies": {
     "vue": "^3.4.33",
