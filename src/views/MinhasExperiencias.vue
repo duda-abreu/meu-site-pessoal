@@ -43,10 +43,10 @@ import { i18nState } from '@/i18n'
 import { imagem } from '@/imagens'
 
 const EMPRESAS = [
-  { id: 1, empresa: 'SEIDOR', empresaLink: 'https://www.seidor.com/pt-br', empresaImagem: 'seidor.png' },
-  { id: 2, empresa: 'IBM', empresaLink: 'https://www.ibm.com', empresaImagem: 'ibm.png' },
-  { id: 3, empresa: 'Icatu Seguros', empresaLink: 'https://www.icatuseguros.com.br', empresaImagem: 'icatu.png' },
-  { id: 4, empresa: "Domino's Pizza", empresaLink: 'https://www.dominos.com.br', empresaImagem: 'dominos.png' }
+  { id: 1, empresa: 'SEIDOR', empresaLink: 'https://www.seidor.com/pt-br', empresaImagem: 'seidor.webp' },
+  { id: 2, empresa: 'IBM', empresaLink: 'https://www.ibm.com', empresaImagem: 'ibm.webp' },
+  { id: 3, empresa: 'Icatu Seguros', empresaLink: 'https://www.icatuseguros.com.br', empresaImagem: 'icatu.webp' },
+  { id: 4, empresa: "Domino's Pizza", empresaLink: 'https://www.dominos.com.br', empresaImagem: 'dominos.webp' }
 ]
 
 const TEXT = {

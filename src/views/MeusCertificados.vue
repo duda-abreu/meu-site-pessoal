@@ -48,8 +48,8 @@ import { imagem } from '@/imagens'
 const CERTIFICADOS_BASE = [
   { id: 1, imagem: 'CambridgeResult.webp' },
   { id: 2, imagem: 'CertificadoExcel.webp' },
-  { id: 3, imagem: 'CertGitGithub.jpg' },
-  { id: 4, imagem: 'CertHtmlCSS.jpg' }
+  { id: 3, imagem: 'CertGitGithub.webp' },
+  { id: 4, imagem: 'CertHtmlCSS.webp' }
 ]
 
 const TEXT = {
