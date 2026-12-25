@@ -135,7 +135,7 @@ a,
 button,
 [role="button"],
 .typewriter-title {
-  cursor: url('./assets/cursor-link.svg') 8 1, pointer !important;
+  cursor: url('./assets/cursor-link.svg') 7 1, pointer !important;
 }
 
 /* Quem pede menos movimento no sistema não vê animações */
