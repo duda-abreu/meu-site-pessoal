@@ -113,7 +113,7 @@ const TEXT = {
         descricao: 'Extensão para Opera GX, Chrome e Edge que lê, edita e converte PDFs direto no navegador, sem conta e sem enviar arquivos.',
         destaques: [
           'Edição do texto dentro do próprio PDF, mantendo fonte, cor e alinhamento',
-          'OCR em português e inglês para tornar PDFs escaneados editáveis',
+          'Reconhece o texto de PDFs escaneados ou de fotos, em português e inglês, para você poder editar',
           'Modo livro em 3D e mais de 40 ferramentas para organizar, converter e proteger'
         ],
         tecnologias: ['JavaScript', 'HTML', 'CSS', 'WebGL', 'PDF.js', 'pdf-lib', 'Tesseract']
@@ -197,7 +197,7 @@ const TEXT = {
         descricao: 'An extension for Opera GX, Chrome and Edge that reads, edits and converts PDFs right in the browser, with no account and no file uploads.',
         destaques: [
           'Edits the text inside the PDF itself, keeping font, color and alignment',
-          'OCR in Portuguese and English to make scanned PDFs editable',
+          'Recognizes the text in scanned or photographed PDFs, in Portuguese and English, so you can edit it',
           '3D book mode and 40+ tools to organize, convert and protect files'
         ],
         tecnologias: ['JavaScript', 'HTML', 'CSS', 'WebGL', 'PDF.js', 'pdf-lib', 'Tesseract']
