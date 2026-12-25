@@ -19,7 +19,7 @@
           :aria-label="`${content.openProject} ${projeto.nome}`"
         >
           <img
-            :src="require(`@/assets/projects/${projeto.imagem}`)"
+            :src="imagem(`projects/${projeto.imagem}`)"
             :alt="projeto.alt"
             :class="[
               'projeto-imagem',
@@ -68,6 +68,7 @@
 
 <script>
 import { i18nState } from '@/i18n'
+import { imagem } from '@/imagens'
 
 const REPOSITORIES = {
   divtrack: 'https://github.com/duda-abreu/divtrack',
@@ -225,7 +226,8 @@ export default {
     projetos() {
       return this.content.projects
     }
-  }
+  },
+  methods: { imagem }
 }
 </script>
 

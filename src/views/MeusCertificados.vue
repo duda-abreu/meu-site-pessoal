@@ -43,6 +43,7 @@
 
 <script>
 import { i18nState } from '@/i18n'
+import { imagem } from '@/imagens'
 
 const CERTIFICADOS_BASE = [
   { id: 1, imagem: 'CambridgeResult.webp' },
@@ -117,7 +118,7 @@ export default {
       }
     },
     getImagemUrl(certificado) {
-      return require(`@/assets/${certificado.imagem}`);
+      return imagem(certificado.imagem);
     }
   },
   beforeUnmount() {

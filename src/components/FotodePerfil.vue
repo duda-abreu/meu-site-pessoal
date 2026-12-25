@@ -8,10 +8,12 @@
 </template>
 
 <script>
+import foto from '@/assets/nova-foto2.webp'
+
 export default {
   data() {
     return {
-      fotoSrc: require('@/assets/nova-foto2.webp') 
+      fotoSrc: foto
     };
   }
 };

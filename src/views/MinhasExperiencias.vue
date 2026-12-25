@@ -6,7 +6,7 @@
         <div class="experiencia-item">
           <div class="empresa-container">
             <a :href="experiencia.empresaLink" target="_blank" class="empresa-link">
-              <img :src="require(`@/assets/${experiencia.empresaImagem}`)" :alt="experiencia.empresa" class="empresa-imagem">
+              <img :src="imagem(experiencia.empresaImagem)" :alt="experiencia.empresa" class="empresa-imagem">
             </a>
             <div class="conteudo-info">
               <h3
@@ -40,6 +40,7 @@
 
 <script>
 import { i18nState } from '@/i18n'
+import { imagem } from '@/imagens'
 
 const EMPRESAS = [
   { id: 1, empresa: 'SEIDOR', empresaLink: 'https://www.seidor.com/pt-br', empresaImagem: 'seidor.png' },
@@ -169,6 +170,7 @@ export default {
     }
   },
   methods: {
+    imagem,
     toggleDetails(id) {
       this.showDetailsMap[id] = !this.showDetailsMap[id];
     }

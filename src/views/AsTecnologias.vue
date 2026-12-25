@@ -18,7 +18,7 @@
               class="tecnologia-link"
             >
               <img
-                :src="require(`@/assets/${tecnologia.imagem}`)"
+                :src="imagem(tecnologia.imagem)"
                 :alt="tecnologia.nome"
                 class="icone-tecnologia"
               >
@@ -33,6 +33,7 @@
 
 <script>
 import { i18nState } from '@/i18n'
+import { imagem } from '@/imagens'
 
 const TECNOLOGIAS = {
   python: { nome: 'Python', imagem: 'python.svg', link: 'https://www.python.org/' },
@@ -103,7 +104,8 @@ export default {
         itens: grupo.itens.map(chave => TECNOLOGIAS[chave])
       }))
     }
-  }
+  },
+  methods: { imagem }
 }
 </script>
 

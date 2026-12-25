@@ -4,7 +4,7 @@ confere ele aqui: [https://duda-abreu.com.br](https://duda-abreu.com.br)
 
 ## tecnologias usadas
 - 💻 vue.js 3 e vue router
-- 🛠️ vue cli (webpack), babel e eslint
+- 🛠️ vite e eslint
 - ✨ javascript, html e css
 - 🚀 deploy na vercel
 
